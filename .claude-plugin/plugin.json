@@ -1,0 +1,6 @@
+{
+  "name": "boss-fight",
+  "version": "0.1.0",
+  "description": "Your failing tests become a boss above the prompt. Fix them to beat it.",
+  "types": "./types/index.d.ts"
+}

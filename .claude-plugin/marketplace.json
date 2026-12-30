@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-boss-fight",
+  "owner": { "name": "DevOpsWithMuhamet" },
+  "plugins": [{ "name": "boss-fight", "source": "./", "description": "Your failing tests become a boss above the prompt. Fix them to beat it." }]
+}
